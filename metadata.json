@@ -1,0 +1,6 @@
+{
+  "name": "FrontRange Flow",
+  "description": "Mobile-first Colorado fly fishing river scout with live USGS flows, 24-hour hydrograph trends, hyper-local Open-Meteo weather, topographic access maps, and offline-ready private waypoint logging.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

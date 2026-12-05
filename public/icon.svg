@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0f172a"/>
+  <!-- Topographic contour arcs -->
+  <path d="M56 340C140 278 210 388 308 320C374 274 422 282 464 316" stroke="#1e293b" stroke-width="14" stroke-linecap="round"/>
+  <path d="M48 408C144 352 224 440 326 378C392 338 434 348 468 372" stroke="#1e293b" stroke-width="12" stroke-linecap="round"/>
+  <!-- Mountain ridge silhouette -->
+  <path d="M96 292L198 148L266 232L326 168L416 292" stroke="#f8fafc" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Active river flow ribbon -->
+  <path d="M96 348C164 300 218 396 296 340C348 302 384 314 420 342" stroke="#0d9488" stroke-width="28" stroke-linecap="round"/>
+  <!-- Gold medal gauge accent -->
+  <circle cx="296" cy="340" r="18" fill="#f59e0b" stroke="#0f172a" stroke-width="8"/>
+</svg>
